@@ -1,0 +1,53 @@
+"""Small hand-written seed dataset for the ML baseline (label 1 = scam-like, 0 = ordinary).
+
+This is intentionally tiny and only used as a *secondary* signal (20% of the score). For better
+accuracy, collect your own labelled messages and run:  python scripts/train_model.py --csv your.csv
+"""
+SCAM = [
+ "Congratulations you are selected for work from home job. Pay Rs 1500 registration fee to confirm your offer letter today",
+ "Your offer is confirmed without interview. Transfer refundable security deposit of Rs 5000 to this UPI id to receive joining kit",
+ "Earn Rs 5000 per day by simple data entry typing work from home no experience required contact on WhatsApp now",
+ "Urgent hiring Amazon part time job like and subscribe youtube videos earn daily payment join our telegram group",
+ "Dear candidate you have been shortlisted by TCS. Send processing fee to HR gmail account within 24 hours or offer will expire",
+ "Direct joining no interview 100% job guarantee limited seats pay training charges and get placement letter",
+ "Your internship letter is ready. Pay laptop courier charges Rs 2500 and share your Aadhaar and bank account number",
+ "You have won lucky draw prize money. Share OTP and bank details to claim your job bonus",
+ "Google hiring freshers salary 80000 per month work from home only 2 hours daily register on this link bit.ly now",
+ "Infosys offer letter attached. To download pay verification fee and send screenshot on telegram immediately",
+ "Congratulations selected as intern stipend 60000 no exam no interview pay Rs 999 security amount refundable after joining",
+ "Hurry last chance part time online task job earn 3000 daily message us on whatsapp to start today",
+ "Wipro HR team: your resume was selected, deposit Rs 3000 as onboarding fee in this account to receive appointment letter",
+ "Work from home form filling captcha typing job guaranteed income pay registration charges 500 only",
+ "Offer letter from Microsoft India HR hr.microsoft.careers@gmail.com pay Rs 4500 for background verification urgent",
+ "Selected without any test. Send your PAN card Aadhaar OTP and pay Rs 1200 processing fee to confirm joining today",
+ "Invest in crypto trading task earn high returns daily part time job join telegram channel now limited slots",
+ "Accenture direct selection letter. Registration fee Rs 2000 to be paid on Paytm number within 12 hours",
+ "Amazon work from home product review job earn 500 per review no qualification needed contact whatsapp number",
+ "Final warning your job offer expires today. Pay the pending training deposit immediately to avoid cancellation",
+ "IBM internship confirmation free of cost? No. Pay Rs 1800 kit charges via UPI, interview will be held on Telegram chat",
+ "Get 100% placement assured job with 40 LPA package for freshers just pay the course and registration fee now",
+]
+LEGIT = [
+ "Dear Priya, we are pleased to offer you the position of Software Engineer Intern starting 1 July. Please find the joining date and reporting manager details below. Regards, HR team",
+ "Your technical interview is scheduled for Tuesday at 11 am on Microsoft Teams. The panel will include two engineers and a hiring manager. Please keep your resume ready",
+ "Thank you for applying. Your application for the Data Analyst role has been received and our recruitment team will review it. We will contact you within two weeks",
+ "Welcome to the company. Your first day is Monday. Please report to the front desk at 9:30 am with your original certificates for document verification as per the joining checklist",
+ "This is to confirm your internship from June to August with a monthly stipend as per company policy. The company does not charge any fee for internships. Sincerely, authorised signatory",
+ "We would like to invite you to an online coding assessment. The test link is valid for seven days and includes two programming questions and one SQL question",
+ "Your offer letter is attached. Please review the terms, sign, and return a scanned copy by the date mentioned. For questions, contact the recruiter at the official careers portal",
+ "Campus placement drive: eligible students of the 2026 batch should register through the college placement cell. Aptitude test followed by technical and HR interviews",
+ "Thank you for attending the interview. We regret to inform you that we are moving forward with other candidates. We will keep your profile for future openings",
+ "Reminder: your onboarding session is on Friday. Laptop and access credentials will be provided by the IT team on your first day. No payment is required at any stage",
+ "As part of the background verification process, our partner agency will contact you. The company bears all verification costs. Please keep your education documents ready",
+ "The internship program runs for eight weeks with weekly mentor meetings and a final project presentation. Stipend will be credited to your bank account monthly",
+ "Please find the job description for the Machine Learning Engineer role: Python, scikit-learn, SQL, and experience with model deployment. Location Bengaluru, hybrid",
+ "We are happy to share that your referral has been shortlisted. The recruiter will schedule a call during working hours and send the calendar invite",
+ "Your application status has been updated. Log in to the careers portal using your registered email to view the next steps and upcoming assessments",
+ "Dear candidate, kindly confirm your availability for the HR discussion between 2 pm and 5 pm this week by replying to this email. Regards, Talent Acquisition",
+ "Annual leave policy and working hours are described in the employee handbook that will be shared on your joining day. Please read it before your first week",
+ "The company will reimburse your travel expenses for the final round on production of tickets. Please submit the claim form to the recruitment coordinator",
+ "Congratulations on completing the internship. Your completion certificate and recommendation letter are attached, signed by the project mentor and HR manager",
+ "Hackathon registration is free for all students. Teams of up to four members can register on the official website before the deadline. Prizes will be announced at the event",
+ "Your campus recruitment offer includes a fixed annual compensation and joining bonus as per the grade. Please carry your college ID for verification on the joining day",
+ "We have received your documents. The HR team will complete verification within five working days and update you through the official portal",
+]

@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 245 246 248; --surface: 255 255 255; --raised: 238 241 245; --line: 222 227 234;
+  --ink: 15 27 45; --muted: 91 104 123; --accent: 14 124 134; --accent-ink: 255 255 255;
+  --low: 31 133 82; --medium: 189 118 0; --high: 205 52 75; --shadow: 15 27 45;
+  color-scheme: light;
+}
+.dark {
+  --bg: 10 16 28; --surface: 17 26 43; --raised: 25 37 59; --line: 38 52 78;
+  --ink: 232 237 245; --muted: 148 163 184; --accent: 60 196 207; --accent-ink: 6 22 30;
+  --low: 74 207 134; --medium: 240 178 56; --high: 255 107 125; --shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg text-ink font-sans antialiased; transition: background-color .25s, color .25s; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 2px; border-radius: 6px; }
+}
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-surface shadow-card; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-accent text-accent-ink hover:brightness-110 active:scale-[.98]; }
+  .btn-ghost { @apply btn border border-line bg-surface text-ink hover:bg-raised; }
+  .btn-danger { @apply btn border border-high/40 bg-high/10 text-high hover:bg-high/20; }
+  .input { @apply w-full rounded-xl border border-line bg-bg px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/70 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30; }
+  .label { @apply mb-1.5 block text-sm font-medium; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  aside, header.app-bar, .no-print { display: none !important; }
+  body { background: white; }
+}
